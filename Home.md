@@ -1,5 +1,8 @@
-# Welcome to the paintmeister wiki!  
+# Welcome to the PaintMeister wiki!  
 ![PaintMeister Logo](http://www8.plala.or.jp/lumidina/picture/paintm-440x280.png)
+  
+[紹介ページ（私のホームページへ）](http://www8.plala.or.jp/lumidina/)  
+[紹介ページ(紹介ページ直接)](http://www8.plala.or.jp/lumidina/programroom.htm#paintmeister)  
   
 紹介  
 手軽にお絵かきができる、HTML5ベースの簡易ペイントツールです。  
