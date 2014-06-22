@@ -2,11 +2,12 @@
 2, テスト
 
 OK?  
-3, githubにpre-releaseでhistory.txtを更新  
+3, githubにpre-releaseでhistory.txtのみを更新  
 4, ウェブ版ソースに反映。自HPへリリース  
 5, しばらく運用（新版実運用期間）  
 IF? 新機能・修正あれば1, からやり直し  
   
 OK?  
-4, ChromeAppsソース、ストアアプリソースに反映  
-5, パッケージングして各リリース  
+6, githubにソースコミット  
+7, ChromeAppsソース、ストアアプリソースに反映  
+8, パッケージングして各リリース  
