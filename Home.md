@@ -1,4 +1,11 @@
 # Welcome to the paintmeister wiki!  
+![PaintMeister Logo](http://www8.plala.or.jp/lumidina/picture/paintm-440x280.png)
+  
+紹介  
+手軽にお絵かきができる、HTML5ベースの簡易ペイントツールです。  
+レイヤー機能がついているのでちょっと凝った絵や、描き間違いの心配なくお絵かきできます。  
+使えるブラシはシンプルなペンの他、本物（に少しだけ似せた）筆がいくつか揃っています。  
+HTMLとjavascriptでどれだけ多彩に作れるかの実験も兼ねているので、今後も本物（っぽい）筆を追加してく予定です。  
   
 主な特徴  
 ・１画面に収まるキャンバス  
